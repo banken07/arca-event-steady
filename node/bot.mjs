@@ -101,7 +101,7 @@ async function tick() {
   state.peakProfitPct = Math.max(state.peakProfitPct, profitPct);
   if (profitPct >= PROFIT_LOCK) state.locked = true;
   save();
-  const pos = (await api('/v1/positions')).positions || [];
+  const pos = (await api('/v1/positions')).items || [];
   const held = new Map(pos.map((p) => [p.symbol, p]));
   const exposure = pos.reduce((s, p) => s + Math.abs(Number(p.market_value || 0)), 0);
   log(`tick equity=$${equity.toFixed(2)} profit=${(profitPct * 100).toFixed(3)}% fees=$${fees.toFixed(2)} exposure=$${exposure.toFixed(0)} positions=${pos.length} locked=${state.locked} minsLeft=${minsLeft}`);

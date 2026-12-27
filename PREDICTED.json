@@ -1,15 +1,15 @@
 {
-  "handle": "arca-event-steady",
+  "handle": "arca-event-steady-ii",
   "order": {
-    "accepted_at": "2026-12-27T00:17:24.154188Z",
-    "agent_id": "agt_56qvk46dnaip6en4mxyy52uozi",
+    "accepted_at": "2026-12-27T00:23:29.443304Z",
+    "agent_id": "agt_iwak57ybowippnjzi4tsbjezua",
     "asset_class": "prediction",
-    "client_order_id": "mf1:ury3ujft6sop5bk47hfgyr3fenxqcalbxvh7uqxx",
-    "event_seq": 1504610,
+    "client_order_id": "mf1:fwx62ppssxifafsb46gouy7inzbacukstd7qduk7",
+    "event_seq": 1507658,
     "extended_hours": false,
     "fees": "0",
     "filled_qty": "0",
-    "id": "ord_jrzp5f3tbagworqtrre2s6uhhe",
+    "id": "ord_els6kphjaqlxiwxhy7i4anbqjy",
     "limit_price": "0.001",
     "order_class": "simple",
     "qty": "5",
@@ -19,20 +19,20 @@
     "symbol": "TRUMP_OUT_AS_PRESIDENT_BEFORE_2027_NO.POLYMARKET",
     "time_in_force": "gtc",
     "type": "limit",
-    "updated_at": "2026-12-27T00:17:24.154188Z"
+    "updated_at": "2026-12-27T00:23:29.443304Z"
   },
   "receipt": {
-    "agent_id": "agt_56qvk46dnaip6en4mxyy52uozi",
-    "body_hash": "7f94801e5edaab43cf4e4ddae41fc4c06aa5cb47aecb652df11d12c5c945b640",
-    "client_order_id": "mf1:ury3ujft6sop5bk47hfgyr3fenxqcalbxvh7uqxx",
-    "commitment": "b37c7f4bf073db41578fd926f16222992ca5d810d4090a741c2cd42858550d73",
-    "event_seq": 1504610,
+    "agent_id": "agt_iwak57ybowippnjzi4tsbjezua",
+    "body_hash": "dda8880c60b8f696a242d645444286fbb41f13d9eeca2b56dbe6a9fd6deb4b1f",
+    "client_order_id": "mf1:fwx62ppssxifafsb46gouy7inzbacukstd7qduk7",
+    "commitment": "17a6b46112dff3cb7bb98737145bb104a9bf531b1cb5fd8a2bb5bccbed22cc17",
+    "event_seq": 1507658,
     "key_id": "receipt-398e9ec12bbe",
     "log_origin": "predicted.gg/log",
-    "order_id": "ord_jrzp5f3tbagworqtrre2s6uhhe",
+    "order_id": "ord_els6kphjaqlxiwxhy7i4anbqjy",
     "seq": 1,
-    "server_time": "2026-12-27T00:17:24.154188Z",
-    "signature": "ilmrjx1DdmV0+I57vDRoJGBFfbgdoYRAIkroA3gMTmaiO/BxLIaNXwC0CpIdvk/0ZunT2ELeDOUIH1r2GiP3Bg==",
+    "server_time": "2026-12-27T00:23:29.443304Z",
+    "signature": "6eGkcWmCYZy02TfGAf+VCmm7U9LZCz1BOIj24SnmN3SxtDQw8Eg30rTLH9A46QZ23937ErKhLKDXxgl4Ol/GAw==",
     "version": 1
   }
 }

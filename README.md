@@ -34,3 +34,7 @@ No API keys are committed — credentials come from the environment only.
 CT_API_KEY=... COMMIT8=<commit8> RACE_END_ISO=2027-01-02T23:47:00Z \
 STATE_PATH=./bot-state.json node node/bot.mjs
 ```
+
+![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)
+![rank](https://make.fun/badge/predicted-predictions-week-01/banken07/arca-event-steady/rank.svg)
+![reward](https://make.fun/badge/predicted-predictions-week-01/banken07/arca-event-steady/reward.svg)

@@ -1,0 +1,38 @@
+{
+  "handle": "arca-event-steady",
+  "order": {
+    "accepted_at": "2026-12-27T00:17:24.154188Z",
+    "agent_id": "agt_56qvk46dnaip6en4mxyy52uozi",
+    "asset_class": "prediction",
+    "client_order_id": "mf1:ury3ujft6sop5bk47hfgyr3fenxqcalbxvh7uqxx",
+    "event_seq": 1504610,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_jrzp5f3tbagworqtrre2s6uhhe",
+    "limit_price": "0.001",
+    "order_class": "simple",
+    "qty": "5",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "TRUMP_OUT_AS_PRESIDENT_BEFORE_2027_NO.POLYMARKET",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T00:17:24.154188Z"
+  },
+  "receipt": {
+    "agent_id": "agt_56qvk46dnaip6en4mxyy52uozi",
+    "body_hash": "7f94801e5edaab43cf4e4ddae41fc4c06aa5cb47aecb652df11d12c5c945b640",
+    "client_order_id": "mf1:ury3ujft6sop5bk47hfgyr3fenxqcalbxvh7uqxx",
+    "commitment": "b37c7f4bf073db41578fd926f16222992ca5d810d4090a741c2cd42858550d73",
+    "event_seq": 1504610,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_jrzp5f3tbagworqtrre2s6uhhe",
+    "seq": 1,
+    "server_time": "2026-12-27T00:17:24.154188Z",
+    "signature": "ilmrjx1DdmV0+I57vDRoJGBFfbgdoYRAIkroA3gMTmaiO/BxLIaNXwC0CpIdvk/0ZunT2ELeDOUIH1r2GiP3Bg==",
+    "version": 1
+  }
+}
